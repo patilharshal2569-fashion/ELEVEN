@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ELEVEN — Architectural Oversized Streetwear</title>
+  <link rel="icon" type="image/svg+xml" href="./logos/final/eleven-favicon.svg" />
+  <link rel="stylesheet" href="./styles/luxury.css" />
+</head>
+<body>
+  <!-- Opening Atelier Curtain Intro (Slow-Motion Luxury Ceremony) -->
+  <div class="intro-curtain" id="introCurtain" aria-hidden="true">
+    <div class="curtain-panel left"></div>
+    <div class="curtain-panel right"></div>
+    <div class="curtain-seam"></div>
+    <div class="curtain-center">
+      <div class="curtain-crest">
+        <svg viewBox="0 0 280 280" width="78" height="78" aria-hidden="true">
+          <defs>
+            <linearGradient id="curtainSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#8d96a6"/>
+              <stop offset="50%" stop-color="#ffffff"/>
+              <stop offset="100%" stop-color="#b4bcc9"/>
+            </linearGradient>
+            <mask id="curtainCut">
+              <rect width="280" height="280" fill="#FFFFFF"/>
+              <polygon points="16,204 264,30 264,78 16,252" fill="#000000"/>
+            </mask>
+          </defs>
+          <g mask="url(#curtainCut)" fill="url(#curtainSilver)">
+            <rect class="crest-pillar-l" x="68" y="20" width="36" height="240"/>
+            <rect class="crest-pillar-r" x="176" y="20" width="36" height="240"/>
+          </g>
+          <polygon class="crest-slash" points="28,208 252,51 252,73 28,230" fill="url(#curtainSilver)"/>
+        </svg>
+      </div>
+      <div class="curtain-brand">ELEVEN</div>
+      <div class="curtain-wordmark">SERIES 01 // ENGINEERED FOR SILENCE</div>
+    </div>
+    <button class="curtain-skip" id="curtainSkipBtn" type="button">Skip Intro</button>
+  </div>
+
+  <!-- Architectural Silver Scroll Progress Line -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle Architectural Background Pinstripe Seams -->
+  <div class="ambient-seams" aria-hidden="true">
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand-link" aria-label="ELEVEN Home">
+        <img src="./logos/final/eleven-lockup-horizontal.svg" alt="ELEVEN" />
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#film">Film</a></li>
+        <li><a href="#configurator">Configurator</a></li>
+        <li><a href="#philosophy">Philosophy</a></li>
+        <li><a href="#fit-engine">Fit Engine</a></li>
+        <li><a href="#waitlist">Drop 01</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="./brand-showcase.html" class="pill-btn" title="Open Brand Logo Book">Brand Kit</a>
+        <button class="pill-btn primary" id="openBagBtn">
+          Bag <span class="bag-count" id="navBagCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="dot"></span>
+          <span>Drop 01 Preview · Series 01 Architectural Fit Studio</span>
+        </div>
+        <h1>Engineered for Silence.<br />Cut for Presence.</h1>
+        <p class="hero-sub">
+          Architectural oversized streetwear crafted around calm proportions, heavyweight fabrics, and twin silver lines.
+          Previewing our inaugural ELEVEN studio silhouettes ahead of our maiden factory run.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#collection" class="pill-btn primary">Explore Collection</a>
+          <a href="#configurator" class="pill-btn">Configure a Piece</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric">
+            <strong>260–440 GSM</strong>
+            <span>Heavyweight Fabrics</span>
+          </div>
+          <div class="metric">
+            <strong>Smart Fit AI</strong>
+            <span>Exact cm Drape Engine</span>
+          </div>
+          <div class="metric">
+            <strong>Zero Deadstock</strong>
+            <span>Community-Voted Drops</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual-stage">
+        <img src="./logos/eleven-signature-master.svg" alt="ELEVEN Official Logo" />
+        <div class="stage-footer-bar">
+          <span>Series 01 // Silence</span>
+          <span>Calm Mind · Best Form</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architectural Brand Marquee Ticker -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span>SERIES 01 // SILENCE</span><i>||</i>
+      <span>260–440 GSM HEAVYWEIGHT</span><i>||</i>
+      <span>ARCHITECTURAL DRAPE</span><i>||</i>
+      <span>SMART-CASUAL &amp; OUTERWEAR</span><i>||</i>
+      <span>CALM MIND · BEST FORM</span><i>||</i>
+      <span>ZERO DEADSTOCK DROPS</span><i>||</i>
+      <span>SERIES 01 // SILENCE</span><i>||</i>
+      <span>260–440 GSM HEAVYWEIGHT</span><i>||</i>
+      <span>ARCHITECTURAL DRAPE</span><i>||</i>
+      <span>SMART-CASUAL &amp; OUTERWEAR</span><i>||</i>
+      <span>CALM MIND · BEST FORM</span><i>||</i>
+      <span>ZERO DEADSTOCK DROPS</span><i>||</i>
+    </div>
+  </div>
+
+  <!-- Atelier Campaign Film / Video Showcase -->
+  <section class="section film-section" id="film">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">00 / Campaign Film</span>
+          <h2>Series 01 in Motion</h2>
+        </div>
+        <p>Experience the quiet presence of Drop 01. Plays our built-in atelier motion reel automatically—or preview your own shoot <code>.mp4</code> directly in the cinema frame.</p>
+      </div>
+
+      <div class="cinema-frame" id="cinemaFrame">
+        <!-- Procedural 60fps Brand Motion Film Canvas (Active when no custom MP4 is loaded) -->
+        <canvas id="campaignFilmCanvas" aria-label="ELEVEN Series 01 Campaign Motion Film"></canvas>
+
+        <!-- Native Video Layer (Plays ./assets/campaign.mp4 if present, or local uploaded video) -->
+        <video id="campaignVideo" autoplay muted loop playsinline preload="metadata" aria-label="ELEVEN Campaign Video">
+          <source src="./assets/campaign.mp4" type="video/mp4" />
+        </video>
+
+        <!-- Atmospheric Film Overlay HUD -->
+        <div class="cinema-hud-top">
+          <span class="cinema-pill"><span class="rec-dot"></span> REEL 01 · SILENCE IN MOTION</span>
+          <span class="cinema-time" id="cinemaChapterLabel">CHAPTER 01 // STILLNESS</span>
+        </div>
+
+        <div class="cinema-hud-bottom">
+          <div class="cinema-controls-left">
+            <button class="cinema-btn" id="filmPlayBtn" type="button">❚❚ Pause</button>
+            <div class="cinema-chapters">
+              <button class="chapter-btn active" data-chapter="0" type="button">01 Silence</button>
+              <button class="chapter-btn" data-chapter="1" type="button">02 Drape</button>
+              <button class="chapter-btn" data-chapter="2" type="button">03 Presence</button>
+            </div>
+          </div>
+
+          <div class="cinema-controls-right">
+            <label class="cinema-btn upload-video-btn" title="Preview your own .mp4 or .webm shoot video">
+              <span>+ Load .MP4 Video</span>
+              <input type="file" id="videoFileInput" accept="video/mp4,video/webm,video/quicktime" hidden />
+            </label>
+            <button class="cinema-btn" id="filmResetBtn" type="button" style="display:none;">Atelier Reel</button>
+            <button class="cinema-btn" id="filmFullscreenBtn" type="button">⤢ Fullscreen</button>
+          </div>
+        </div>
+
+        <div class="cinema-progress-track">
+          <div class="cinema-progress-fill" id="cinemaProgressFill"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Drop 01 Sample Collection Grid -->
+  <section class="section" id="collection">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">01 / Drop 01 Catalog</span>
+          <h2>The Sample Collection</h2>
+        </div>
+        <p>Smart-casual and architectural essentials—Shirts, Polos, Tees, Jackets (Shackets, Bombers, Denim, Puffers &amp; Hoodies), Chinos &amp; Cargos.</p>
+      </div>
+
+      <div class="filter-toolbar">
+        <div class="filter-pills" id="categoryFilters">
+          <button class="filter-btn active" onclick="setCategory('All', this)">All (11)</button>
+          <button class="filter-btn" onclick="setCategory('Tops', this)">Tops</button>
+          <button class="filter-btn" onclick="setCategory('Jackets', this)">Jackets</button>
+          <button class="filter-btn" onclick="setCategory('Bottoms', this)">Bottoms</button>
+        </div>
+
+        <select class="sort-select" id="sortSelect" aria-label="Sort collection">
+          <option value="featured">Sort: Curated Order</option>
+          <option value="votes">Sort: Most Voted for Drop 01</option>
+          <option value="price-asc">Sort: Price Low → High</option>
+          <option value="price-desc">Sort: Price High → Low</option>
+        </select>
+      </div>
+
+      <div class="catalog-grid" id="catalogGrid"></div>
+    </div>
+  </section>
+
+  <!-- Mercedes-Style Piece Configurator -->
+  <section class="section" id="configurator">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">02 / Interactive Studio</span>
+          <h2>Piece Configurator</h2>
+        </div>
+        <p>Inspect front and back tailoring, switch fabric colorways, and verify exact centimeter measurements like a flagship car configurator.</p>
+      </div>
+
+      <div class="configurator-shell">
+        <!-- Live Garment Pedestal -->
+        <div class="config-stage" id="configStage">
+          <div class="stage-top-controls">
+            <div class="segmented" role="group" aria-label="Garment angle">
+              <button class="seg-btn active" id="viewFrontBtn" onclick="setConfigView('front')">Front</button>
+              <button class="seg-btn" id="viewBackBtn" onclick="setConfigView('back')">Back</button>
+            </div>
+            <div class="segmented" role="group" aria-label="Studio lighting">
+              <button class="seg-btn active" id="lightDarkBtn" onclick="setStageLight('dark')">Obsidian Studio</button>
+              <button class="seg-btn" id="lightSilverBtn" onclick="setStageLight('silver')">Silver Showroom</button>
+            </div>
+          </div>
+
+          <div class="garment-canvas-wrap" id="configCanvas"></div>
+
+          <div class="stage-bottom-spec">
+            <span id="stageCodeLabel">01 / TEE</span>
+            <span id="stageColorLabel">Obsidian Black</span>
+          </div>
+        </div>
+
+        <!-- Specs & Controls -->
+        <div class="config-panel">
+          <div>
+            <div class="piece-tabs" id="pieceTabs"></div>
+          </div>
+
+          <div>
+            <span class="benchmark-pill" id="cfgBenchmark">Benchmark</span>
+            <div class="config-title-row">
+              <h3 id="cfgName">Loading...</h3>
+              <div class="config-price" id="cfgPrice">₹0</div>
+            </div>
+            <p class="config-desc" id="cfgDesc"></p>
+          </div>
+
+          <div class="spec-row">
+            <div class="spec-box">
+              <span>Fabric Weight</span>
+              <strong id="cfgGsm">—</strong>
+            </div>
+            <div class="spec-box">
+              <span>Silhouette Cut</span>
+              <strong id="cfgFit">—</strong>
+            </div>
+          </div>
+
+          <div>
+            <div class="control-label">
+              <span>Colorway Finish</span>
+              <span id="cfgColorName">—</span>
+            </div>
+            <div class="swatch-row" id="cfgSwatches"></div>
+          </div>
+
+          <div>
+            <div class="control-label">
+              <span>Select Size</span>
+              <a href="#fit-engine" style="color:var(--silver-bright);text-decoration:none;">Need Fit Help →</a>
+            </div>
+            <div class="size-row" id="cfgSizes"></div>
+            <div class="measurement-strip" id="cfgMeasurements"></div>
+          </div>
+
+          <div class="config-actions">
+            <button class="pill-btn primary" id="cfgAddBagBtn">Add to Bag</button>
+            <button class="pill-btn" id="cfgVoteBtn">▲ Vote (<span id="cfgVoteCount">0</span>)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy Contrast Editorial Section -->
+  <section class="silver-band" id="philosophy">
+    <div class="container silver-grid">
+      <div class="silver-mark-card">
+        <img src="./logos/final/eleven-master-light.svg" alt="ELEVEN Obsidian on Silver" />
+        <span style="font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#484f5c;">
+          State of Mind // ELEVEN
+        </span>
+      </div>
+
+      <div>
+        <span class="section-tag">03 / Philosophy</span>
+        <h2>Stillness in Full Command.</h2>
+        <p class="silver-lead">
+          True confidence never raises its voice—it arrives the moment what you wear settles your mind into effortless calm.
+          ELEVEN is crafted for that rare, unbothered clarity: completely relaxed, quietly assured, and anchored by one unspoken conviction—<em>I am the best.</em>
+        </p>
+
+        <div class="pillars-3">
+          <div class="pillar-card">
+            <span>01 // Inner Calm</span>
+            <h3>Unforced Ease</h3>
+            <p>When nothing pulls, stiffens, or distracts, your body relaxes and your mind clears the moment you put it on.</p>
+          </div>
+          <div class="pillar-card">
+            <span>02 // Mental Clarity</span>
+            <h3>Composed Confidence</h3>
+            <p>True poise comes from clarity rather than volume—an effortless match between how you feel inside and how you stand.</p>
+          </div>
+          <div class="pillar-card">
+            <span>03 // Presence</span>
+            <h3>Quiet Authority</h3>
+            <p>No noise, no performance—just the calm, unshakeable certainty that you are at your best in any room.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Smart Fit & Size Engine -->
+  <section class="section" id="fit-engine">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">04 / Built-In Fit Tech</span>
+          <h2>Smart Size Engine</h2>
+        </div>
+        <p>Built to eliminate guesswork and online returns. Dial in your height, weight, and preferred oversized drape for an instant fit match.</p>
+      </div>
+
+      <div class="fit-engine-grid">
+        <div class="fit-controls">
+          <div class="range-block">
+            <label>
+              <span>Your Height</span>
+              <strong><span id="fitHeightVal">175</span> cm</strong>
+            </label>
+            <input type="range" id="fitHeight" min="155" max="195" value="175" />
+          </div>
+
+          <div class="range-block">
+            <label>
+              <span>Your Weight</span>
+              <strong><span id="fitWeightVal">68</span> kg</strong>
+            </label>
+            <input type="range" id="fitWeight" min="45" max="110" value="68" />
+          </div>
+
+          <div>
+            <div class="control-label"><span>Preferred Oversized Drape</span></div>
+            <div class="drape-options">
+              <button class="size-btn" onclick="setDrape('relaxed', this)">Clean Relaxed</button>
+              <button class="size-btn active" onclick="setDrape('boxy', this)">Signature Boxy</button>
+              <button class="size-btn" onclick="setDrape('ultra', this)">Ultra Oversized</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="fit-result-card">
+          <div>
+            <div class="control-label">
+              <span>Recommended ELEVEN Size</span>
+              <span>96% Fit Match</span>
+            </div>
+            <div class="rec-size-badge" id="fitRecSize">M</div>
+            <p style="font-size:13px;color:var(--text-secondary);margin-top:8px;" id="fitExplanation">
+              Balanced boxy shoulder drop with clean waist stack for your proportions.
+            </p>
+          </div>
+
+          <div class="fit-stats" id="fitStatBoxes"></div>
+
+          <button class="pill-btn primary" id="applyFitBtn">Apply Recommended Size to Configurator</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Drop 01 Waitlist -->
+  <section class="section" id="waitlist" style="border-bottom:none;">
+    <div class="container">
+      <div class="waitlist-box">
+        <span class="section-tag">05 / Private Release</span>
+        <h2>Reserve Drop 01 Early Access</h2>
+        <p>Be first in line when these Drop 01 studio silhouettes enter our limited inaugural ELEVEN production batch.</p>
+        <form class="waitlist-form" id="waitlistForm">
+          <input type="email" id="waitlistEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="pill-btn primary">Join Drop 01</button>
+        </form>
+        <div class="waitlist-confirm" id="waitlistConfirm"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-wrap">
+      <img src="./logos/final/eleven-lockup-horizontal.svg" alt="ELEVEN" style="height:24px;width:auto;" />
+      <p>ELEVEN Flagship Prototype · Sample Catalog powered by <code>data/catalog.js</code> (Swap with your own Drop 01 photos anytime)</p>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Shopping Bag -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping Bag">
+    <div class="drawer-head">
+      <strong style="letter-spacing:0.12em;text-transform:uppercase;font-size:13px;">Your Bag (<span id="drawerCount">0</span>)</strong>
+      <button class="close-btn" id="closeBagBtn" aria-label="Close bag">✕</button>
+    </div>
+    <div class="shipping-bar">
+      <div id="shippingMsg">Add ₹2,999 for complimentary express delivery across India.</div>
+      <div class="shipping-track"><div class="shipping-fill" id="shippingFill"></div></div>
+    </div>
+    <div class="drawer-items" id="bagItems"></div>
+    <div class="drawer-foot">
+      <div style="display:flex;justify-content:space-between;font-size:15px;font-weight:600;">
+        <span>Estimated Subtotal</span>
+        <span id="bagSubtotal">₹0</span>
+      </div>
+      <button class="pill-btn primary" id="checkoutBtn">Preview Order Summary</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="./data/catalog.js"></script>
+  <script src="./js/garment-renderer.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

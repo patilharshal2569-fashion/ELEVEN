@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="silverCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4D8DF"/>
+      <stop offset="50%" stop-color="#C2C7D0"/>
+      <stop offset="100%" stop-color="#B0B6C0"/>
+    </linearGradient>
+    <linearGradient id="embossBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EDEFF2"/>
+      <stop offset="55%" stop-color="#D8DCE2"/>
+      <stop offset="100%" stop-color="#8C939E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Tonal Silver-on-Silver Backdrop (Inspired by 1st Birthday Silver Suit) -->
+  <rect width="800" height="800" fill="url(#silverCard)"/>
+
+  <!-- Subtle full-height tonal pinstripes of the same silver family -->
+  <line x1="382" y1="0" x2="382" y2="800" stroke="#B6BCC6" stroke-width="1.5"/>
+  <line x1="418" y1="0" x2="418" y2="800" stroke="#B6BCC6" stroke-width="1.5"/>
+
+  <!-- Sculpted Tonal Silver 11 Emblem -->
+  <g transform="translate(336, 200)">
+    <!-- Shadow edge for embossed look -->
+    <rect x="4" y="4" width="38" height="210" fill="#9AA0AA"/>
+    <rect x="90" y="4" width="38" height="210" fill="#9AA0AA"/>
+    <!-- Highlight edge -->
+    <rect x="0" y="0" width="38" height="210" fill="url(#embossBar)"/>
+    <rect x="86" y="0" width="38" height="210" fill="url(#embossBar)"/>
+  </g>
+
+  <!-- Deep Slate Pewter Wordmark -->
+  <text x="400" y="512"
+        text-anchor="middle"
+        fill="#393E46"
+        font-family="'Helvetica Neue', 'Arial', sans-serif"
+        font-size="60"
+        font-weight="600"
+        letter-spacing="26">ELEVEN</text>
+
+  <text x="400" y="558"
+        text-anchor="middle"
+        fill="#6D737D"
+        font-family="'Helvetica Neue', 'Arial', sans-serif"
+        font-size="13"
+        font-weight="500"
+        letter-spacing="9">SILENT CONFIDENCE</text>
+</svg>
